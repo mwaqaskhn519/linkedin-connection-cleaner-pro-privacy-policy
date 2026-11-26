@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – LinkedIn Connection Cleaner Pro</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf9fa,#121016);--paper:light-dark(#ffffff,#1a171f);--ink:light-dark(#1b1622,#efeaf1);--body:light-dark(#463f4e,#cfc7d3);--mute:light-dark(#7a7182,#a197a7);--line:light-dark(#eee8ec,#2c2732);--ru:light-dark(#b4234a,#ff8fac);--ru2:#951a3c;--blush:light-dark(#fcecf1,#33202a);--blush2:light-dark(#f6d3de,#4a2634);--inkbg:#15131c;--hd:"Bricolage Grotesque","Public Sans",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.75 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+.skip{position:absolute;left:12px;top:-60px;z-index:90;background:#fff;color:#15131c;padding:10px 14px;border-radius:8px;font-weight:700;text-decoration:none}.skip:focus{top:12px}
+.ico{width:100%;height:100%}
+.ico .f{fill:currentColor;opacity:.18}
+.ico .s{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:max(5vw,18px)}
+/* header */
+.hero{position:relative;overflow:hidden;background:var(--inkbg);color:#fff;padding:clamp(34px,6vw,66px) 0 clamp(56px,6vw,74px)}
+.hero::before{content:"";position:absolute;width:560px;height:560px;right:-160px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgb(180 35 74 / .55),transparent 65%)}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:linear-gradient(90deg,transparent,rgb(255 143 172 / .6),transparent)}
+.hgrid{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:end}
+.mark{display:inline-flex;align-items:center;gap:10px;margin:0 0 16px;padding:6px 14px 6px 6px;border-radius:99px;background:rgb(255 255 255 / .07);border:1px solid rgb(255 255 255 / .14);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ffc2d2}
+.mark i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#b4234a;color:#fff}
+.mark i svg{width:16px;height:16px}
+.mark .tk{stroke-dasharray:14;stroke-dashoffset:14;animation:draw .9s .3s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+h1{margin:0;font-family:var(--hd);font-size:clamp(30px,5vw,52px);line-height:1.04;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+.sub{margin:16px 0 0;max-width:52ch;font-size:16px;color:rgb(255 255 255 / .74)}
+.date{margin:18px 0 0;font-size:14px;color:rgb(255 255 255 / .62)}.date b{color:#fff;font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fact{padding:16px;border-radius:14px;background:rgb(255 255 255 / .05);border:1px solid rgb(255 255 255 / .1);transition:background-color .3s,border-color .3s,transform .3s}
+.fact:hover{background:rgb(255 255 255 / .09);border-color:rgb(255 143 172 / .45);transform:translateY(-2px)}
+.fact i{display:block;width:26px;height:26px;color:#ff8fac;margin-bottom:10px}
+.fact b{display:block;font-family:var(--hd);font-size:16px;font-weight:700;line-height:1.25}
+.fact span{display:block;margin-top:3px;font-size:13.5px;line-height:1.45;color:rgb(255 255 255 / .65)}
+/* index */
+.index{position:relative;z-index:2;max-width:1120px;margin:-26px auto 0;padding-inline:max(5vw,18px)}
+.index .box{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 40px -30px rgb(21 19 28 / .5);padding:18px 22px 10px}
+.index .hd{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 6px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.index .hd b{font-family:var(--hd);font-size:17px;font-weight:700;color:var(--ink)}
+.index .hd span{font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.index ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:28px}
+.index li{border-bottom:1px solid var(--line)}
+.index li:nth-last-child(-n+3){border-bottom:0}
+.index a{position:relative;display:flex;align-items:center;gap:14px;min-height:50px;padding:8px 6px 8px 12px;color:var(--body);text-decoration:none;font-size:15px;font-weight:600;transition:color .2s,background-color .2s}
+.index a::before{content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:3px;background:var(--ru);transform:scaleY(0);transition:transform .25s}
+.index a b{flex:none;font-size:12.5px;font-weight:700;color:var(--mute);font-variant-numeric:tabular-nums;letter-spacing:.04em;transition:color .2s}
+.index a span{flex:1}
+.index a svg{flex:none;width:16px;height:16px;color:var(--ru);opacity:0;transform:translateX(-4px);transition:opacity .2s,transform .2s}
+.index a:hover{color:var(--ink)}.index a:hover svg{opacity:1;transform:none}.index a:hover b{color:var(--ru)}
+.index a.on{color:var(--ru)}.index a.on b{color:var(--ru)}.index a.on::before{transform:none}
+/* sections */
+main{padding-block:10px 10px}
+.sec{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:clamp(24px,4vw,52px);padding:40px 0 34px;border-bottom:1px solid var(--line);scroll-margin-top:14px}
+.sec:last-child{border-bottom:0}
+.sec:focus{outline:none}
+.sec h2{display:flex;align-items:center;gap:14px;margin:0 0 14px;font-family:var(--hd);font-size:clamp(23px,2.8vw,29px);line-height:1.2;font-weight:700;letter-spacing:-.015em}
+.sec h2 i{flex:none;display:grid;place-items:center;width:48px;height:48px;padding:11px;border-radius:14px;background:var(--blush);color:var(--ru);transition:background-color .35s,color .35s,transform .35s}
+.sec h2 small{display:block;font-family:"Public Sans",system-ui,sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+.sec.hit h2 i{background:var(--ru);color:#fff;transform:rotate(-6deg) scale(1.05)}
+.txt{color:var(--body);max-width:68ch}
+.txt p{margin:0 0 14px}.txt p:last-child{margin:0}
+.txt ul{list-style:none;margin:0 0 14px;padding:0}.txt ul:last-child{margin:0}
+.txt li{position:relative;margin:10px 0;padding-left:26px}
+.txt li::before{content:"";position:absolute;left:2px;top:.5em;width:11px;height:11px;border-radius:3px;background:var(--ru);transform:rotate(45deg) scale(.75)}
+.txt strong{color:var(--ink);font-weight:700}
+.note{align-self:start;position:sticky;top:24px;margin-top:62px;padding:16px 18px;border-radius:14px;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--ru);box-shadow:0 14px 30px -26px rgb(21 19 28 / .4)}
+.note p{margin:0;font-size:15px;line-height:1.6;color:var(--body)}
+.note small{display:flex;align-items:center;gap:7px;margin-bottom:6px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ru)}
+.note small svg{width:15px;height:15px}
+.card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px 18px;align-items:center;margin-top:6px;padding:20px 22px;border-radius:16px;background:var(--inkbg);color:#fff;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:#b4234a}
+.card>i{display:grid;place-items:center;width:52px;height:52px;padding:12px;border-radius:14px;background:rgb(255 255 255 / .08);color:#ff8fac}
+.card small{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgb(255 255 255 / .6)}
+.card a.em{font-family:var(--hd);font-size:clamp(18px,2.4vw,22px);font-weight:700;color:#fff;text-decoration:none;overflow-wrap:anywhere;border-bottom:1px solid rgb(255 143 172 / .5)}
+.card a.em:hover{border-color:#ff8fac}
+.card .act{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}
+.card .act a,.card .act button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 18px;border-radius:10px;font:700 15px "Public Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s}
+.card .act a{background:#b4234a;color:#fff;border:1px solid #b4234a}.card .act a:hover{background:#951a3c}
+.card .act button{background:transparent;color:#fff;border:1px solid rgb(255 255 255 / .28)}.card .act button:hover{border-color:#ff8fac;color:#ffc2d2}
+.card .act svg{width:18px;height:18px}
+footer{padding:22px 0 46px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+/* dot navigator */
+.dots{position:fixed;right:18px;top:50%;z-index:30;transform:translateY(-50%);list-style:none;margin:0;padding:10px 6px;border-radius:99px;background:color-mix(in srgb,var(--paper) 88%,transparent);border:1px solid var(--line);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .3s}
+.dots.show{opacity:1;pointer-events:auto}
+.dots a{position:relative;display:grid;place-items:center;width:30px;height:30px;color:var(--mute);text-decoration:none;font-size:11px;font-weight:700}
+.dots a::before{content:"";width:8px;height:8px;border-radius:99px;background:var(--blush2);transition:height .3s,background-color .3s}
+.dots a.on::before{height:22px;background:var(--ru)}
+.dots a span{position:absolute;right:40px;top:50%;transform:translateY(-50%) translateX(6px);white-space:nowrap;padding:6px 10px;border-radius:8px;background:var(--inkbg);color:#fff;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.dots a:hover span,.dots a:focus-visible span{opacity:1;transform:translateY(-50%)}
+/* phone bar + overlay */
+.pbar,.grid{display:none}
+.index a:focus-visible,.dots a:focus-visible,.pbar button:focus-visible,.grid a:focus-visible,.grid .x:focus-visible,.card a:focus-visible,.card button:focus-visible{outline:3px solid var(--ru);outline-offset:2px}
+.js .sec{opacity:0;transform:translateY(12px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.8,.2,1)}
+.js .sec.seen{opacity:1;transform:none}
+@media(max-width:1180px){.dots{display:none}}
+@media(max-width:980px){
+.hgrid{grid-template-columns:minmax(0,1fr)}
+.index{display:none}.hero{padding-bottom:34px}
+.sec{grid-template-columns:minmax(0,1fr);gap:0;padding:30px 0 26px;scroll-margin-top:76px}
+.sec{display:flex;flex-direction:column}.sec>div:first-child{display:contents}
+.sec h2{order:1}.note{order:2;position:static;margin:0 0 16px;box-shadow:none}.txt{order:3}
+.pbar{display:block;position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.pbar button{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;padding:8px max(5vw,18px);border:0;background:transparent;color:var(--ink);font:600 15px "Public Sans",system-ui,sans-serif;text-align:left;cursor:pointer}
+.pbar svg.rg{flex:none;width:38px;height:38px;transform:rotate(-90deg)}
+.pbar .tr{fill:none;stroke:var(--blush2);stroke-width:3.5}.pbar .pr{fill:none;stroke:var(--ru);stroke-width:3.5;stroke-linecap:round;stroke-dasharray:100.5;stroke-dashoffset:100.5}
+.pbar .t{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.pbar .t small{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ru);line-height:1.2}
+.pbar .all{flex:none;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:99px;background:var(--blush);color:var(--ru);font-size:13.5px;font-weight:700}
+.pbar .all svg{width:15px;height:15px}
+.grid{display:block;position:fixed;inset:0;z-index:70;overflow:auto;padding:22px max(5vw,18px) 30px;background:var(--inkbg);color:#fff;opacity:0;visibility:hidden;transform:scale(1.02);transition:opacity .25s,transform .25s,visibility 0s .25s}
+.grid.open{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .25s}
+.grid header{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.grid header p{margin:0;font-family:var(--hd);font-size:22px;font-weight:700}
+.grid .x{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid rgb(255 255 255 / .2);background:transparent;color:#fff;cursor:pointer}
+.grid .x svg{width:20px;height:20px}
+.grid ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.grid a{display:flex;flex-direction:column;gap:10px;min-height:104px;padding:14px;border-radius:14px;background:rgb(255 255 255 / .05);border:1px solid rgb(255 255 255 / .1);color:#fff;text-decoration:none;font-weight:600;font-size:15px;line-height:1.3}
+.grid a i{display:block;width:26px;height:26px;color:#ff8fac}
+.grid a b{font-size:12px;font-weight:700;color:rgb(255 255 255 / .5)}
+.grid a.on{background:#b4234a;border-color:#b4234a}.grid a.on i{color:#fff}.grid a.on b{color:rgb(255 255 255 / .8)}
+}
+@media(max-width:560px){body{font-size:16px}.facts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fact{padding:13px}.card{grid-template-columns:minmax(0,1fr)}.card>i{display:none}.card .act a,.card .act button{flex:1 1 130px}.card a.em{font-size:17px}}
+@media(hover:none){.fact:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.mark .tk{stroke-dashoffset:0}.js .sec{opacity:1;transform:none}}
+@media print{.dots,.pbar,.grid,.skip,.index,.card .act{display:none!important}.hero{background:none;color:#000}.hero::before{display:none}.sub,.date,.fact span{color:#333}.js .sec{opacity:1;transform:none}.note{position:static}}
+</style>
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#s1">Skip to the policy</a>
+<header class="hero"><div class="wrap hgrid">
+<div>
+<p class="mark"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path class="tk" d="M6.5 12.5l3.6 3.6 7.4-8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Privacy Policy</p>
+<h1>LinkedIn Connection Cleaner Pro</h1>
+<p class="sub">How the Extension handles your information, explained in full and in plain words beside every section.</p>
+<p class="date">Effective <b>26 November 2026</b> · Chrome extension</p>
+</div>
+<div class="facts"><div class="fact"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><rect x="3" y="4" width="18" height="12" rx="2.5"/></g><g class="s"><rect x="3" y="4" width="18" height="12" rx="2.5"/><path d="M8.5 20h7M12 16v4M9.5 10l2 2 3.5-3.5"/></g></svg></i><b>Stays on your device</b><span>Your list, rules and history are saved in your browser.</span></div><div class="fact"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><rect x="5" y="10" width="14" height="10" rx="2.5"/></g><g class="s"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8.5 10V7.5a3.5 3.5 0 0 1 7 0V10M12 14v2.5"/></g></svg></i><b>No password needed</b><span>It works in your own signed-in LinkedIn tab.</span></div><div class="fact"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><circle cx="12" cy="12" r="9"/></g><g class="s"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12M10 9.5h3.5a1.6 1.6 0 0 1 0 3.2h-3a1.6 1.6 0 0 0 0 3.2H14M12 8v1.5M12 15.9v1.5"/></g></svg></i><b>Never sold</b><span>No ads, analytics or tracking of any kind.</span></div><div class="fact"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><circle cx="8" cy="15" r="4.5"/></g><g class="s"><circle cx="8" cy="15" r="4"/><path d="M11 12l8-8M16 7l2.5 2.5M14 9l1.5 1.5"/></g></svg></i><b>One outside check</b><span>Only your license key goes to Gumroad.</span></div></div>
+</div></header>
+<nav class="index" aria-labelledby="idx-h"><div class="box"><p class="hd"><b id="idx-h">Contents</b><span>9 sections</span></p><ol><li><a href="#s1" title="1. Overview"><b>01</b><span>Overview</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></li><li><a href="#s2" title="2. Information we access"><b>02</b><span>Information we access</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></li><li><a href="#s3" title="3. How we use information"><b>03</b><span>How we use information</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></li><li><a href="#s4" title="4. Where your data is kept"><b>04</b><span>Where your data is kept</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></li><li><a href="#s5" title="5. What we share"><b>05</b><span>What we share</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></li><li><a href="#s6" title="6. Our commitments"><b>06</b><span>Our commitments</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></li><li><a href="#s7" title="7. Children"><b>07</b><span>Children</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></li><li><a href="#s8" title="8. Changes to this policy"><b>08</b><span>Changes to this policy</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></li><li><a href="#s9" title="9. Contact us"><b>09</b><span>Contact us</span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></li></ol></div></nav>
+<div class="pbar"><button type="button" aria-expanded="false" aria-controls="grid"><svg class="rg" viewBox="0 0 38 38" aria-hidden="true"><circle class="tr" cx="19" cy="19" r="16"/><circle class="pr" cx="19" cy="19" r="16"/></svg><span class="t"><small>Section <output>1</output> of 9</small><span>Overview</span></span><span class="all"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>All</span></button></div>
+<main class="wrap" id="policy">
+<section class="sec" id="s1" tabindex="-1"><div><h2><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><rect x="5" y="3" width="14" height="18" rx="3"/></g><g class="s"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h6M9 16h3.5"/></g></svg></i><span><small>Section 1</small><span class="t">Overview</span></span></h2><div class="txt"><p>This Privacy Policy explains how LinkedIn Connection Cleaner Pro (“the Extension”) handles your information. In this policy, “we”, “us” and “our” mean the developer of the Extension.</p>
+<p>The Extension helps you remove your own LinkedIn connections from your LinkedIn Connections page, either the people you select or many at once with Bulk rules. It works inside your browser. We never receive your LinkedIn data, and we never sell it.</p></div></div><aside class="note"><small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>In plain words</small><p>A tool that removes the LinkedIn connections you choose, right in your browser.</p></aside></section>
+<section class="sec" id="s2" tabindex="-1"><div><h2><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><circle cx="12" cy="12" r="9"/></g><g class="s"><circle cx="12" cy="7.5" r="2.3"/><circle cx="6.5" cy="16" r="2.3"/><circle cx="17.5" cy="16" r="2.3"/><path d="M10.6 9.4l-2.8 4.6M13.4 9.4l2.8 4.6M8.8 16h6.4"/></g></svg></i><span><small>Section 2</small><span class="t">Information we access</span></span></h2><div class="txt"><ul>
+<li><strong>Your connections:</strong> the details shown on your Connections page, such as name, job title, profile photo, profile link and the date you connected. This lets you see your list in the popup, choose people and keep a removal history.</li>
+<li><strong>Your LinkedIn tab:</strong> the Extension works in the LinkedIn tab where you are already signed in, and uses LinkedIn’s own buttons to remove the people you choose. It never asks for or saves your password.</li>
+<li><strong>License key:</strong> if you buy Pro, the key you enter is used only to check your purchase.</li>
+<li><strong>Support reports:</strong> only if you choose to send one, the message you write and the name and email you add, if any.</li>
+</ul></div></div><aside class="note"><small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>In plain words</small><p>It reads only what your Connections page already shows you.</p></aside></section>
+<section class="sec" id="s3" tabindex="-1"><div><h2><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><circle cx="12" cy="12" r="9"/></g><g class="s"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6M15.5 6H18v2.5"/></g></svg></i><span><small>Section 3</small><span class="t">How we use information</span></span></h2><div class="txt"><ul>
+<li>To show your connections with smart filters, so you can select people or set Bulk rules.</li>
+<li>To remove only the people you choose, and always skip the people you protect.</li>
+<li>To follow the speed you set, show live progress, and let you pause or stop at any time.</li>
+<li>To keep a removal history you can view and download.</li>
+<li>To remember your settings and theme, count your free removals and check your license.</li>
+<li>To read and answer the support reports you send us.</li>
+</ul></div></div><aside class="note"><small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>In plain words</small><p>Only to remove the people you pick, at the pace you set.</p></aside></section>
+<section class="sec" id="s4" tabindex="-1"><div><h2><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><rect x="3.5" y="5" width="17" height="14" rx="3"/></g><g class="s"><rect x="3.5" y="5" width="17" height="14" rx="3"/><circle cx="12" cy="12" r="3"/><path d="M12 9v-.8M12 15.8V15M15 12h.8M8.2 12H9M7 19v1.5M17 19v1.5"/></g></svg></i><span><small>Section 4</small><span class="t">Where your data is kept</span></span></h2><div class="txt"><p>Your settings, Bulk rules, protected people, connections list, clean-up progress and removal history are saved only in your browser, on your own device. None of it is sent to us or anyone else.</p>
+<p>Files you download are saved on your device and stay under your control. You can clear your history from the History tab and your protected list from the Settings tab, and removing the Extension deletes its saved data.</p></div></div><aside class="note"><small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>In plain words</small><p>Everything is saved in your own browser, and you can clear it any time.</p></aside></section>
+<section class="sec" id="s5" tabindex="-1"><div><h2><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><rect x="3" y="8" width="7" height="8" rx="2"/></g><g class="s"><rect x="3" y="8" width="7" height="8" rx="2"/><rect x="14" y="4" width="7" height="6" rx="2"/><rect x="14" y="14" width="7" height="6" rx="2"/><path d="M10 12h2v-5h2M12 12v5h2"/></g></svg></i><span><small>Section 5</small><span class="t">What we share</span></span></h2><div class="txt"><p>We do not sell or share your data. The Extension only connects to these services, and only for the reasons below:</p>
+<ul>
+<li><strong>LinkedIn</strong> (linkedin.com): to show your connections and remove the people you choose, using your own session.</li>
+<li><strong>Gumroad</strong>, our payment provider: when you activate Pro, and when you open the Extension after that, your license key and the product ID are sent only to check that your license is valid. No LinkedIn data is included.</li>
+<li><strong>FormSubmit</strong> (formsubmit.co): only when you press Send report, your support report is delivered to our email through this service. It contains the topic, your message and, only if you type them, your name and email. If “Include technical details” is ticked, it also includes the Extension version, browser version, platform, your plan, how many connections are loaded, selected and protected, and your speed and theme settings. It never includes the names or profiles of your connections.</li>
+</ul>
+<p>You can also send the same report from your own Gmail instead. If you buy Pro, the payment happens on Gumroad’s website, under Gumroad’s own terms.</p></div></div><aside class="note"><small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>In plain words</small><p>Only the license check, and support reports you choose to send.</p></aside></section>
+<section class="sec" id="s6" tabindex="-1"><div><h2><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><path d="M12 3l7.5 2.8v6c0 4.7-3.1 8.2-7.5 9.6-4.4-1.4-7.5-4.9-7.5-9.6v-6z"/></g><g class="s"><path d="M12 3l7.5 2.8v6c0 4.7-3.1 8.2-7.5 9.6-4.4-1.4-7.5-4.9-7.5-9.6v-6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></g></svg></i><span><small>Section 6</small><span class="t">Our commitments</span></span></h2><div class="txt"><ul>
+<li>We never sell or rent your data.</li>
+<li>We never use your data for ads or credit decisions.</li>
+<li>We use your data only to help you remove the connections you choose.</li>
+<li>We never add tracking, analytics or outside code.</li>
+</ul></div></div><aside class="note"><small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>In plain words</small><p>No selling, no ads, no tracking, ever.</p></aside></section>
+<section class="sec" id="s7" tabindex="-1"><div><h2><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><circle cx="12" cy="8" r="4"/></g><g class="s"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20.5c.8-3.8 3.3-6 6.5-6s5.7 2.2 6.5 6M9.5 4.6l-1-1.6M14.5 4.6l1-1.6"/></g></svg></i><span><small>Section 7</small><span class="t">Children</span></span></h2><div class="txt"><p>The Extension is not intended for children.</p></div></div><aside class="note"><small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>In plain words</small><p>This tool is made for adults.</p></aside></section>
+<section class="sec" id="s8" tabindex="-1"><div><h2><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><circle cx="12" cy="12" r="9"/></g><g class="s"><path d="M19.5 12A7.5 7.5 0 1 1 17 6.4"/><path d="M19.5 3.5v4h-4"/><path d="M12 8.5V12l2.5 1.5"/></g></svg></i><span><small>Section 8</small><span class="t">Changes to this policy</span></span></h2><div class="txt"><p>If we change this policy, we will post the new version on this page with a new effective date.</p></div></div><aside class="note"><small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>In plain words</small><p>Any change will be posted here with a new date.</p></aside></section>
+<section class="sec" id="s9" tabindex="-1"><div><h2><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><rect x="3" y="5" width="18" height="14" rx="3"/></g><g class="s"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></g></svg></i><span><small>Section 9</small><span class="t">Contact us</span></span></h2><div class="txt"><p>If you have any questions about this Privacy Policy, please email us.</p>
+<div class="card"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><rect x="3" y="5" width="18" height="14" rx="3"/></g><g class="s"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></g></svg></i><div><small>Email</small><a class="em" href="mailto:mwaqaskhn519@gmail.com?subject=LinkedIn%20Connection%20Cleaner%20Pro%20-%20Privacy%20question">mwaqaskhn519@gmail.com</a></div><div class="act"><a href="mailto:mwaqaskhn519@gmail.com?subject=LinkedIn%20Connection%20Cleaner%20Pro%20-%20Privacy%20question"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h13M12 6l6 6-6 6"/></svg><span>Email us</span></a><button type="button" data-v="mwaqaskhn519@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg><span>Copy</span></button></div></div></div></div><aside class="note"><small><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>In plain words</small><p>Questions? Just email us.</p></aside></section>
+</main>
+<footer class="wrap">LinkedIn Connection Cleaner Pro is an independent tool and is not affiliated with, endorsed or sponsored by LinkedIn Corporation.</footer>
+<ol class="dots" aria-label="Sections"><li><a href="#s1" aria-label="1. Overview"><span>1. Overview</span></a></li><li><a href="#s2" aria-label="2. Information we access"><span>2. Information we access</span></a></li><li><a href="#s3" aria-label="3. How we use information"><span>3. How we use information</span></a></li><li><a href="#s4" aria-label="4. Where your data is kept"><span>4. Where your data is kept</span></a></li><li><a href="#s5" aria-label="5. What we share"><span>5. What we share</span></a></li><li><a href="#s6" aria-label="6. Our commitments"><span>6. Our commitments</span></a></li><li><a href="#s7" aria-label="7. Children"><span>7. Children</span></a></li><li><a href="#s8" aria-label="8. Changes to this policy"><span>8. Changes to this policy</span></a></li><li><a href="#s9" aria-label="9. Contact us"><span>9. Contact us</span></a></li></ol>
+<div class="grid" id="grid" role="dialog" aria-modal="true" aria-label="All sections"><header><p>All sections</p><button class="x" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header><ol><li><a href="#s1"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><rect x="5" y="3" width="14" height="18" rx="3"/></g><g class="s"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h6M9 16h3.5"/></g></svg></i><b>01</b>Overview</a></li><li><a href="#s2"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><circle cx="12" cy="12" r="9"/></g><g class="s"><circle cx="12" cy="7.5" r="2.3"/><circle cx="6.5" cy="16" r="2.3"/><circle cx="17.5" cy="16" r="2.3"/><path d="M10.6 9.4l-2.8 4.6M13.4 9.4l2.8 4.6M8.8 16h6.4"/></g></svg></i><b>02</b>Information we access</a></li><li><a href="#s3"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><circle cx="12" cy="12" r="9"/></g><g class="s"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6M15.5 6H18v2.5"/></g></svg></i><b>03</b>How we use information</a></li><li><a href="#s4"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><rect x="3.5" y="5" width="17" height="14" rx="3"/></g><g class="s"><rect x="3.5" y="5" width="17" height="14" rx="3"/><circle cx="12" cy="12" r="3"/><path d="M12 9v-.8M12 15.8V15M15 12h.8M8.2 12H9M7 19v1.5M17 19v1.5"/></g></svg></i><b>04</b>Where your data is kept</a></li><li><a href="#s5"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><rect x="3" y="8" width="7" height="8" rx="2"/></g><g class="s"><rect x="3" y="8" width="7" height="8" rx="2"/><rect x="14" y="4" width="7" height="6" rx="2"/><rect x="14" y="14" width="7" height="6" rx="2"/><path d="M10 12h2v-5h2M12 12v5h2"/></g></svg></i><b>05</b>What we share</a></li><li><a href="#s6"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><path d="M12 3l7.5 2.8v6c0 4.7-3.1 8.2-7.5 9.6-4.4-1.4-7.5-4.9-7.5-9.6v-6z"/></g><g class="s"><path d="M12 3l7.5 2.8v6c0 4.7-3.1 8.2-7.5 9.6-4.4-1.4-7.5-4.9-7.5-9.6v-6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></g></svg></i><b>06</b>Our commitments</a></li><li><a href="#s7"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><circle cx="12" cy="8" r="4"/></g><g class="s"><circle cx="12" cy="8" r="3.5"/><path d="M5.5 20.5c.8-3.8 3.3-6 6.5-6s5.7 2.2 6.5 6M9.5 4.6l-1-1.6M14.5 4.6l1-1.6"/></g></svg></i><b>07</b>Children</a></li><li><a href="#s8"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><circle cx="12" cy="12" r="9"/></g><g class="s"><path d="M19.5 12A7.5 7.5 0 1 1 17 6.4"/><path d="M19.5 3.5v4h-4"/><path d="M12 8.5V12l2.5 1.5"/></g></svg></i><b>08</b>Changes to this policy</a></li><li><a href="#s9"><i><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g class="f"><rect x="3" y="5" width="18" height="14" rx="3"/></g><g class="s"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></g></svg></i><b>09</b>Contact us</a></li></ol></div>
+<script>(()=>{
+const S=[...document.querySelectorAll('.sec')],L=[...document.querySelectorAll('.index a,.dots a,.grid a')],dots=document.querySelector('.dots'),hero=document.querySelector('.hero'),pb=document.querySelector('.pbar button'),grid=document.querySelector('.grid'),pr=document.querySelector('.pbar .pr'),root=document.documentElement;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;let cur=-1,lock=0,tick=false;
+const T=S.map(s=>s.querySelector('h2 .t').textContent);
+function mark(n){if(n===cur)return;cur=n;L.forEach(a=>{const on=a.getAttribute('href')==='#'+S[n].id;a.classList.toggle('on',on);on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')});pb.querySelector('output').textContent=n+1;pb.querySelector('.t>span').textContent=T[n];pb.setAttribute('aria-label','Section '+(n+1)+' of '+S.length+': '+T[n]+'. Open all sections')}
+function upd(){tick=false;const max=root.scrollHeight-innerHeight,p=max>0?Math.min(1,scrollY/max):0;pr.style.strokeDashoffset=String(100.5*(1-p));dots.classList.toggle('show',hero.getBoundingClientRect().bottom<0);if(Date.now()<lock)return;const line=innerHeight*.32;let n=0;S.forEach((x,i)=>{if(x.getBoundingClientRect().top<=line)n=i});if(innerHeight+scrollY>=root.scrollHeight-4)n=S.length-1;mark(n)}
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});addEventListener('resize',upd);
+function openG(){grid.classList.add('open');pb.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';(grid.querySelector('a.on')||grid.querySelector('a')).focus({preventScroll:true})}
+function closeG(f){grid.classList.remove('open');pb.setAttribute('aria-expanded','false');document.body.style.overflow='';if(f)pb.focus()}
+pb.addEventListener('click',openG);grid.querySelector('.x').addEventListener('click',()=>closeG(true));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&grid.classList.contains('open'))closeG(true)});
+function go(t){const n=S.indexOf(t);if(n<0)return;closeG(false);lock=Date.now()+(reduce?50:900);mark(n);t.classList.add('seen');t.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});t.focus({preventScroll:true});S.forEach(x=>x.classList.remove('hit'));t.classList.add('hit');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('hit'),1600);try{history.replaceState(null,'','#'+t.id)}catch(err){}}
+L.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(document.querySelector(a.getAttribute('href')))}));
+document.querySelector('.skip').addEventListener('click',e=>{e.preventDefault();go(S[0])});
+document.querySelectorAll('.card button').forEach(b=>b.addEventListener('click',()=>{const l=b.querySelector('span');try{navigator.clipboard.writeText(b.dataset.v).then(()=>{l.textContent='Copied';setTimeout(()=>l.textContent='Copy',1600)},()=>{l.textContent='Select and copy'})}catch(e){l.textContent='Select and copy'}}));
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}}),{rootMargin:'0px 0px -6% 0px'});S.forEach(x=>io.observe(x))}else S.forEach(x=>x.classList.add('seen'));
+const h=location.hash.slice(1);requestAnimationFrame(()=>{const t=/^s[0-9]+$/.test(h)&&document.getElementById(h);if(t){t.classList.add('seen');mark(S.indexOf(t))}else mark(0);upd()});
+})()</script>
+</body>
+</html>
